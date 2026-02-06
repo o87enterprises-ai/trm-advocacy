@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&family=Sacramento&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-trm-text font-sans antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-serif font-bold;
+  }
+}
+
+/* Custom transitions for the 300ms ease-out requested */
+.trm-transition {
+  @apply transition-all duration-300 ease-out;
+}
+
+/* Cinematic Overlay for Hero */
+.hero-overlay {
+  background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.15));
+}
