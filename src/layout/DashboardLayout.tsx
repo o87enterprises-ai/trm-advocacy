@@ -1,5 +1,5 @@
 import React from 'react';
-import { LayoutDashboard, MessageSquare, FileText, Calendar, CreditCard, Settings, LogOut } from 'lucide-react';
+import { LayoutDashboard, MessageSquare, FileText, Calendar, CreditCard, LogOut } from 'lucide-react';
 
 export const DashboardLayout = ({ children }: { children: React.ReactNode }) => {
   const menuItems = [

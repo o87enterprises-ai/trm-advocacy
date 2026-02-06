@@ -1,5 +1,5 @@
 import { DashboardLayout } from '../layout/DashboardLayout';
-import { FileUp, Clock, AlertCircle, CheckCircle2 } from 'lucide-react';
+import { FileUp, CheckCircle2 } from 'lucide-react';
 
 export const ClientPortal = () => {
   return (

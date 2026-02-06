@@ -1,7 +1,6 @@
 import { Navigation } from '../layout/Navigation';
 import { Button } from '../components/Button';
 import { motion } from 'framer-motion';
-import { Shield, Users, Clock, CheckCircle } from 'lucide-react';
 
 export const LandingPage = () => {
   return (

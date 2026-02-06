@@ -1,5 +1,5 @@
 import { DashboardLayout } from '../layout/DashboardLayout';
-import { FileText, Download, Trash2, Eye } from 'lucide-react';
+import { FileText, Download, Eye } from 'lucide-react';
 
 export const DocumentManager = () => {
   const docs = [
